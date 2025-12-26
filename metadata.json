@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Multi-Agent PocketFlow Chat",
+  "description": "A high-end multi-agent orchestration interface using the PocketFlow philosophy. It features a Planner Agent and a Refiner Agent working together via the Gemini API to solve complex tasks with visible thinking processes.",
+  "requestFramePermissions": []
+}
